@@ -1,2 +1,2 @@
-# my-first-gssoc-project.
-My first repository for learning Open Source and Git basics for GSSoC 2026.
+# My GSSoC 2026 Journey 
+I am a beginner learning to code on my phone!
